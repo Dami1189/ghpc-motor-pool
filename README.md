@@ -6,9 +6,10 @@
 
 ![GHPC](https://img.shields.io/badge/GHPC-build%2020261130-556b2f)
 ![MelonLoader](https://img.shields.io/badge/MelonLoader-0.7.x-7b5ea7)
+![Released](https://img.shields.io/badge/vehicles-8%20of%20125%20released-2e8b57)
 ![Version](https://img.shields.io/badge/version-0.1.0%20test-c0392b)
 
-**[Download](../../releases/latest)** · [Install](#install) · [The vehicles](#the-vehicles) · [Known issues](#known-issues)
+**[Download](../../releases/latest)** · [Install](#install) · [The vehicles](#the-vehicles) · [Vehicle list](#vehicle-list) · [Known issues](#known-issues)
 
 [![Discord](https://img.shields.io/badge/Discord-GHPC%20modding-5865F2?logo=discord&logoColor=white)](https://discord.gg/BW2sgyCht7)
 
@@ -43,6 +44,195 @@ Each one has a gunner tutorial on the Grafenwoehr Training Range list.
 - **Your vehicle:** on the game's own missions, pick one of these for yourself in the briefing. The rest of the mission stays as it was.
 - **Mission settings:** on the game's mission settings screen you can swap the friendly and enemy vehicle rows for ours too.
 - **Phase Line:** put them in your own missions.
+
+## Vehicle list
+
+**8 of 125 vehicles released** (6%)
+
+```
+Released            ██░░░░░░░░░░░░░░░░░░░░░░░    8
+Real sight done     █░░░░░░░░░░░░░░░░░░░░░░░░    3
+Sight checked       ████████░░░░░░░░░░░░░░░░░   39
+Sight researched    ███████████████░░░░░░░░░░   75
+```
+
+✅ Released: in the download, with a gunner tutorial.  
+🎯 Real sight done: sight built from real data, tutorial next.  
+🔧 Sight checked in game: researched sight, looked at in game, needs a full test.  
+📝 Sight researched: model and sight data ready, not tested yet.
+
+<details>
+<summary><b>🇺🇸 USA (27)</b></summary>
+
+| Vehicle | Type | Era | Status |
+|---|---|---|---|
+| M4A1 (76) W Sherman | Tanks | WW2 | ✅ Released |
+| M4A3E8 Sherman | Tanks | WW2 | 🔧 Sight checked in game |
+| M26 Pershing | Tanks | WW2 | 🔧 Sight checked in game |
+| M48A1 Patton | Tanks | Cold War | 📝 Sight researched |
+| T95E1 | Tanks | Cold War | 📝 Sight researched |
+| M103 | Tanks | Cold War | 📝 Sight researched |
+| M60A1 | Tanks | Cold War | 📝 Sight researched |
+| M60A3 TTS | Tanks | Cold War | 📝 Sight researched |
+| M1 Abrams | Tanks | Cold War | 📝 Sight researched |
+| M1A1 Abrams | Tanks | Cold War | 📝 Sight researched |
+| M1A2 SEP | Tanks | Modern | 📝 Sight researched |
+| M1A2 SEP v2 (Trophy) | Tanks | Modern | 🎯 Real sight done, tutorial next |
+| M2A4 | Light tanks, recon & armoured cars | WW2 | 📝 Sight researched |
+| M5A1 Stuart | Light tanks, recon & armoured cars | WW2 | 🔧 Sight checked in game |
+| M8 Greyhound | Light tanks, recon & armoured cars | WW2 | 🔧 Sight checked in game |
+| M24 Chaffee | Light tanks, recon & armoured cars | WW2 | 🔧 Sight checked in game |
+| M551 Sheridan | Light tanks, recon & armoured cars | Cold War | 📝 Sight researched |
+| HSTV-L | Light tanks, recon & armoured cars | Cold War | 📝 Sight researched |
+| M1128 MGS | Light tanks, recon & armoured cars | Modern | 📝 Sight researched |
+| M18 Hellcat | Tank destroyers | WW2 | 🔧 Sight checked in game |
+| M36 Jackson | Tank destroyers | WW2 | 🔧 Sight checked in game |
+| M3 Bradley | IFVs | Cold War | 📝 Sight researched |
+| M3A3 Bradley | IFVs | Modern | 📝 Sight researched |
+| M901 ITV | Missile carriers | Cold War | 📝 Sight researched |
+| M16 MGMC | Anti-air | WW2 | 🔧 Sight checked in game |
+| XM246 | Anti-air | Cold War | 📝 Sight researched |
+| ADATS | Anti-air | Cold War | 📝 Sight researched |
+
+</details>
+
+<details>
+<summary><b>🇩🇪 Germany (31)</b></summary>
+
+| Vehicle | Type | Era | Status |
+|---|---|---|---|
+| A7V | Tanks | WW1 | 🔧 Sight checked in game |
+| Beutepanzer Mk IV | Tanks | WW1 | 🔧 Sight checked in game |
+| Pz.Kpfw. III Ausf. N | Tanks | WW2 | 🔧 Sight checked in game |
+| Pz.Kpfw. IV Ausf. H | Tanks | WW2 | ✅ Released |
+| Tiger Ausf. H1 | Tanks | WW2 | 🔧 Sight checked in game |
+| Tiger Ausf. E | Tanks | WW2 | 🔧 Sight checked in game |
+| Panther Ausf. A | Tanks | WW2 | 🔧 Sight checked in game |
+| Tiger II (H) | Tanks | WW2 | 🔧 Sight checked in game |
+| M48 Super | Tanks | Cold War | 📝 Sight researched |
+| Leopard 1A5 | Tanks | Cold War | 📝 Sight researched |
+| Leopard 2AV | Tanks | Cold War | 📝 Sight researched |
+| Leopard 2A4 | Tanks | Cold War | 📝 Sight researched |
+| Leopard 2A5 | Tanks | Modern | 📝 Sight researched |
+| Leopard 2A6 | Tanks | Modern | 📝 Sight researched |
+| Leopard 2A7V | Tanks | Modern | 📝 Sight researched |
+| Sd.Kfz. 222 | Light, recon & armoured cars | WW2 | 🔧 Sight checked in game |
+| Sd.Kfz. 234/2 Puma | Light, recon & armoured cars | WW2 | 🔧 Sight checked in game |
+| Wiesel 1 MK20 | Light, recon & armoured cars | Modern | ✅ Released |
+| Boxer (Cockerill 3105) | Light, recon & armoured cars | Modern | 📝 Sight researched |
+| StuG III Ausf. G | Tank destroyers & assault guns | WW2 | 🔧 Sight checked in game |
+| Sd.Kfz. 251/9 | Tank destroyers & assault guns | WW2 | 🔧 Sight checked in game |
+| Kanonenjagdpanzer | Tank destroyers & assault guns | Cold War | 📝 Sight researched |
+| Marder 1A3 | IFVs | Cold War | 📝 Sight researched |
+| Begleitpanzer 57 | IFVs | Cold War | 📝 Sight researched |
+| Puma VJTF | IFVs | Modern | ✅ Released |
+| Raketenjagdpanzer 2 | Missile carriers | Cold War | 📝 Sight researched |
+| Wiesel 1 TOW | Missile carriers | Modern | ✅ Released |
+| Wiesel 1 MELLS | Missile carriers | Modern | ✅ Released |
+| Sd.Kfz. 251/21 | Anti-air | WW2 | 🔧 Sight checked in game |
+| Gepard 1A2 | Anti-air | Cold War | 📝 Sight researched |
+| Wiesel 2 Ozelot | Anti-air | Modern | ✅ Released |
+
+</details>
+
+<details>
+<summary><b>🇬🇧 UK (20)</b></summary>
+
+| Vehicle | Type | Era | Status |
+|---|---|---|---|
+| Mark V | Tanks | WW1 | 🔧 Sight checked in game |
+| Churchill VII | Tanks | WW2 | 🔧 Sight checked in game |
+| Cromwell V | Tanks | WW2 | 🔧 Sight checked in game |
+| Sherman Firefly | Tanks | WW2 | 🔧 Sight checked in game |
+| Comet I | Tanks | WW2 | 🔧 Sight checked in game |
+| Centurion Mk 10 | Tanks | Cold War | 📝 Sight researched |
+| Chieftain Mk 10 | Tanks | Cold War | 📝 Sight researched |
+| Challenger 1 | Tanks | Cold War | 📝 Sight researched |
+| Challenger 2 TES | Tanks | Modern | 📝 Sight researched |
+| Stuart (M3A1) | Light, recon & armoured cars | WW2 | 🔧 Sight checked in game |
+| Daimler Mk II | Light, recon & armoured cars | WW2 | 🔧 Sight checked in game |
+| AEC Mk II | Light, recon & armoured cars | WW2 | 🔧 Sight checked in game |
+| Scimitar | Light, recon & armoured cars | Cold War | 📝 Sight researched |
+| Ajax | Light, recon & armoured cars | Modern | 📝 Sight researched |
+| Achilles | Tank destroyers | WW2 | 🔧 Sight checked in game |
+| Warrior | IFVs | Cold War | 📝 Sight researched |
+| Striker | Missile carriers | Cold War | 📝 Sight researched |
+| FV438 Swingfire | Missile carriers | Cold War | 📝 Sight researched |
+| T17E2 Staghound AA | Anti-air | WW2 | 🔧 Sight checked in game |
+| Tracked Rapier | Anti-air | Cold War | 📝 Sight researched |
+
+</details>
+
+<details>
+<summary><b>🇫🇷 France (10)</b></summary>
+
+| Vehicle | Type | Era | Status |
+|---|---|---|---|
+| Saint-Chamond | Tanks | WW1 | 🔧 Sight checked in game |
+| AMX-30 | Tanks | Cold War | 📝 Sight researched |
+| AMX-30 B2 | Tanks | Cold War | 📝 Sight researched |
+| Leclerc S1 | Tanks | Modern | 📝 Sight researched |
+| Leclerc S2 | Tanks | Modern | 📝 Sight researched |
+| AMX-13/90 | Light, recon & armoured cars | Cold War | 📝 Sight researched |
+| AMX-10RC | Light, recon & armoured cars | Cold War | 📝 Sight researched |
+| Jaguar EBRC | Light, recon & armoured cars | Modern | 📝 Sight researched |
+| AMX-10P | IFVs | Cold War | 📝 Sight researched |
+| VBCI | IFVs | Modern | 📝 Sight researched |
+
+</details>
+
+<details>
+<summary><b>🇷🇺 USSR / Russia (30)</b></summary>
+
+| Vehicle | Type | Era | Status |
+|---|---|---|---|
+| T-34-85 | Tanks | WW2 | 🔧 Sight checked in game |
+| T-34-85 (D-5T) | Tanks | WW2 | 🔧 Sight checked in game |
+| IS-2 (1944) | Tanks | WW2 | 🔧 Sight checked in game |
+| IS-7 | Tanks | Cold War | 📝 Sight researched |
+| T-10M | Tanks | Cold War | 📝 Sight researched |
+| Object 279 | Tanks | Cold War | 📝 Sight researched |
+| T-55A | Tanks | Cold War | 📝 Sight researched |
+| T-62 | Tanks | Cold War | 📝 Sight researched |
+| T-64B | Tanks | Cold War | 📝 Sight researched |
+| T-80B | Tanks | Cold War | 📝 Sight researched |
+| Object 292 | Tanks | Cold War | 📝 Sight researched |
+| T-72B3 (Arena) | Tanks | Modern | 📝 Sight researched |
+| T-80BVM | Tanks | Modern | 📝 Sight researched |
+| T-90M | Tanks | Modern | 📝 Sight researched |
+| T-60 | Light, recon & armoured cars | WW2 | 🔧 Sight checked in game |
+| T-70 | Light, recon & armoured cars | WW2 | 🔧 Sight checked in game |
+| BA-11 | Light, recon & armoured cars | WW2 | 🔧 Sight checked in game |
+| PT-76B | Light, recon & armoured cars | Cold War | 📝 Sight researched |
+| SU-85M | Tank destroyers | WW2 | 🔧 Sight checked in game |
+| SU-100 | Tank destroyers | WW2 | 🔧 Sight checked in game |
+| BMP-1 | IFVs & APCs | Cold War | 📝 Sight researched |
+| BMP-2 | IFVs & APCs | Cold War | 📝 Sight researched |
+| BTR-80A | IFVs & APCs | Cold War | 📝 Sight researched |
+| BMP-3 | IFVs & APCs | Modern | 📝 Sight researched |
+| BMD-4M | IFVs & APCs | Modern | 📝 Sight researched |
+| BTR-90 | IFVs & APCs | Modern | 📝 Sight researched |
+| BTR-82AT | IFVs & APCs | Modern | 📝 Sight researched |
+| BMPT Terminator | IFVs & APCs | Modern | 🎯 Real sight done, tutorial next |
+| IT-1 | Missile carriers | Cold War | 📝 Sight researched |
+| ZSU-23-4M4 | Anti-air | Modern | 📝 Sight researched |
+
+</details>
+
+<details>
+<summary><b>🌍 Others (7)</b></summary>
+
+| Vehicle | Type | Era | Status |
+|---|---|---|---|
+| 🇸🇪 Strv 103C | Tanks | Cold War | 📝 Sight researched |
+| 🇸🇰 T-72M2 Moderna | Tanks | Modern | 🎯 Real sight done, tutorial next |
+| 🇮🇹 C1 Ariete | Tanks | Modern | 📝 Sight researched |
+| 🇯🇵 Type 10 | Tanks | Modern | 📝 Sight researched |
+| 🇨🇳 ZTZ99 | Tanks | Modern | 📝 Sight researched |
+| 🇨🇳 ZTZ99W | Tanks | Modern | 📝 Sight researched |
+| 🇩🇰 CV 9035 DK | IFVs | Modern | ✅ Released |
+
+</details>
 
 ## Install
 

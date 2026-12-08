@@ -9,7 +9,7 @@
 ![Released](https://img.shields.io/badge/vehicles-8%20of%20125%20released-2e8b57)
 ![Version](https://img.shields.io/badge/version-0.1.0%20test-c0392b)
 
-**[Download](../../releases/latest)** · [Install](#install) · [The vehicles](#the-vehicles) · [Vehicle list](#vehicle-list) · [Known issues](#known-issues)
+**[Download](../../releases)** · [Install](#install) · [The vehicles](#the-vehicles) · [Vehicle list](#vehicle-list) · [Known issues](#known-issues)
 
 [![Discord](https://img.shields.io/badge/Discord-GHPC%20modding-5865F2?logo=discord&logoColor=white)](https://discord.gg/BW2sgyCht7)
 
@@ -237,7 +237,7 @@ Sight researched    ███████████████░░░░░
 ## Install
 
 1. You need MelonLoader 0.7.x on GHPC.
-2. Download `Motor_Pool_Test_1.zip` from [releases](../../releases/latest).
+2. Download `Motor_Pool_Test_1.zip` from [releases](../../releases).
 3. Unpack it into the game's `Bin` folder, so you get `Bin/Mods/MotorPool.dll` and `Bin/UserData/MotorPool/`.
 4. Start the game.
 

@@ -259,6 +259,6 @@ Works next to Combat Overhaul, Phase Line and Task Force.
 
 ## Credits
 
-- Vehicle models and sounds: War Thunder, Gaijin Entertainment. Used free, never sold.
+- Vehicle models and sounds: War Thunder, Gaijin Entertainment.
 - Tutorial photos: credited on each page.
 - GHPC: Radian Simulations. This mod isn't affiliated with them.

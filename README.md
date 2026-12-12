@@ -6,8 +6,8 @@
 
 ![GHPC](https://img.shields.io/badge/GHPC-build%2020261130-556b2f)
 ![MelonLoader](https://img.shields.io/badge/MelonLoader-0.7.x-7b5ea7)
-![Released](https://img.shields.io/badge/vehicles-8%20of%20125%20released-2e8b57)
-![Version](https://img.shields.io/badge/version-0.1.0%20test-c0392b)
+![Released](https://img.shields.io/badge/vehicles-15%20of%20125%20released-2e8b57)
+![Version](https://img.shields.io/badge/version-0.1.2%20test-c0392b)
 
 **[Download](../../releases)** · [Install](#install) · [The vehicles](#the-vehicles) · [Vehicle list](#vehicle-list) · [Known issues](#known-issues)
 
@@ -21,7 +21,7 @@ Motor Pool adds new vehicles to GHPC you can drive and fight in. It's its own mo
 
 The 3D models come from War Thunder (free, credited). Everything you fight with is rebuilt from real data: gunner sights with real reticles and thermal screens, ammo, ballistics, armour, crew, damage and sounds.
 
-**This is an early test build.** 8 vehicles, the ones I've tested myself. Expect bugs, and please report them.
+**This is an early test build.** 15 vehicles, the ones I've tested myself. Expect bugs, and please report them.
 
 ## The vehicles
 
@@ -33,8 +33,15 @@ The 3D models come from War Thunder (free, credited). Everything you fight with 
 | Wiesel 2 Ozelot | Stinger | yes |
 | Puma (VJTF) | MK30-2/ABM 30 mm + Spike LR | yes |
 | CV 9035 DK | Bushmaster III 35 mm | yes |
+| BMPT Terminator | 2× 30 mm 2A42 + 9M120 Ataka + 2× AG-30 | yes |
 | M4A1 (76) W Sherman | 76 mm M1A1 | yes |
 | Panzer IV Ausf. H | 7.5 cm KwK 40 | yes |
+| Panther Ausf. A | 7.5 cm KwK 42 | yes |
+| Tiger Ausf. E | 8.8 cm KwK 36 | yes |
+| Tiger II (H) | 8.8 cm KwK 43 | yes |
+| T-34-85 (D-5T) | 85 mm D-5T | yes |
+| SU-85M | 85 mm D-5S | yes |
+| SU-100 | 100 mm D-10S | yes |
 
 Each one has a gunner tutorial on the Grafenwoehr Training Range list.
 
@@ -47,12 +54,12 @@ Each one has a gunner tutorial on the Grafenwoehr Training Range list.
 
 ## Vehicle list
 
-**8 of 125 vehicles released** (6%)
+**15 of 125 vehicles released** (12%)
 
 ```
-Released            ██░░░░░░░░░░░░░░░░░░░░░░░    8
-Real sight done     █░░░░░░░░░░░░░░░░░░░░░░░░    3
-Sight checked       ████████░░░░░░░░░░░░░░░░░   39
+Released            ███░░░░░░░░░░░░░░░░░░░░░░   15
+Real sight done     █░░░░░░░░░░░░░░░░░░░░░░░░    2
+Sight checked       ███████░░░░░░░░░░░░░░░░░░   33
 Sight researched    ███████████████░░░░░░░░░░   75
 ```
 
@@ -106,9 +113,9 @@ Sight researched    ███████████████░░░░░
 | Pz.Kpfw. III Ausf. N | Tanks | WW2 | 🔧 Sight checked in game |
 | Pz.Kpfw. IV Ausf. H | Tanks | WW2 | ✅ Released |
 | Tiger Ausf. H1 | Tanks | WW2 | 🔧 Sight checked in game |
-| Tiger Ausf. E | Tanks | WW2 | 🔧 Sight checked in game |
-| Panther Ausf. A | Tanks | WW2 | 🔧 Sight checked in game |
-| Tiger II (H) | Tanks | WW2 | 🔧 Sight checked in game |
+| Tiger Ausf. E | Tanks | WW2 | ✅ Released |
+| Panther Ausf. A | Tanks | WW2 | ✅ Released |
+| Tiger II (H) | Tanks | WW2 | ✅ Released |
 | M48 Super | Tanks | Cold War | 📝 Sight researched |
 | Leopard 1A5 | Tanks | Cold War | 📝 Sight researched |
 | Leopard 2AV | Tanks | Cold War | 📝 Sight researched |
@@ -187,7 +194,7 @@ Sight researched    ███████████████░░░░░
 | Vehicle | Type | Era | Status |
 |---|---|---|---|
 | T-34-85 | Tanks | WW2 | 🔧 Sight checked in game |
-| T-34-85 (D-5T) | Tanks | WW2 | 🔧 Sight checked in game |
+| T-34-85 (D-5T) | Tanks | WW2 | ✅ Released |
 | IS-2 (1944) | Tanks | WW2 | 🔧 Sight checked in game |
 | IS-7 | Tanks | Cold War | 📝 Sight researched |
 | T-10M | Tanks | Cold War | 📝 Sight researched |
@@ -204,8 +211,8 @@ Sight researched    ███████████████░░░░░
 | T-70 | Light, recon & armoured cars | WW2 | 🔧 Sight checked in game |
 | BA-11 | Light, recon & armoured cars | WW2 | 🔧 Sight checked in game |
 | PT-76B | Light, recon & armoured cars | Cold War | 📝 Sight researched |
-| SU-85M | Tank destroyers | WW2 | 🔧 Sight checked in game |
-| SU-100 | Tank destroyers | WW2 | 🔧 Sight checked in game |
+| SU-85M | Tank destroyers | WW2 | ✅ Released |
+| SU-100 | Tank destroyers | WW2 | ✅ Released |
 | BMP-1 | IFVs & APCs | Cold War | 📝 Sight researched |
 | BMP-2 | IFVs & APCs | Cold War | 📝 Sight researched |
 | BTR-80A | IFVs & APCs | Cold War | 📝 Sight researched |
@@ -213,7 +220,7 @@ Sight researched    ███████████████░░░░░
 | BMD-4M | IFVs & APCs | Modern | 📝 Sight researched |
 | BTR-90 | IFVs & APCs | Modern | 📝 Sight researched |
 | BTR-82AT | IFVs & APCs | Modern | 📝 Sight researched |
-| BMPT Terminator | IFVs & APCs | Modern | 🎯 Real sight done, tutorial next |
+| BMPT Terminator | IFVs & APCs | Modern | ✅ Released |
 | IT-1 | Missile carriers | Cold War | 📝 Sight researched |
 | ZSU-23-4M4 | Anti-air | Modern | 📝 Sight researched |
 
@@ -245,6 +252,8 @@ Works next to Combat Overhaul, Phase Line and Task Force.
 
 ## Known issues
 
+- Commander views on fixed-turret tank destroyers (SU-85M, SU-100) can still shift with the gun barrel.
+- Occasional AAR hit-position desync on terrain-stopped hits is still being investigated.
 - CV 9035 DK tutorial, thermal lesson: the laser can read past the truck at 1200 m, lay on its middle and lase again.
 - Panzer IV HE on the Ural truck sometimes needs a second hit.
 
